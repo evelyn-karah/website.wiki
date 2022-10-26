@@ -11,3 +11,5 @@ and
 ```
 git config --local user.email evelyn.karah@gmail.com
 ```
+
+* How to set an alternative SSH command for git: https://superuser.com/a/912281/11588
